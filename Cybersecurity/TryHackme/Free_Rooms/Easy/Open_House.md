@@ -1,6 +1,6 @@
 # Open House
 
-Every personalised phishing email starts with information somebody left out in the open. Learn to find it the way an attacker would.
+Every personalised phishing email starts with information somebody left out in the open. Learn to find it the way an attacker would.  
 
 ## Solution :-
 
@@ -13,7 +13,7 @@ Open the terminal and type:
 exiftool
 ```
 
-Check whether ExifTool is installed.
+Check whether ExifTool is installed.  
 
 
 **2. Open Firefox**
@@ -32,7 +32,7 @@ http://MACHINE_IP/robots.txt
 
 Found a directory:
 
-`/archive/`
+`/archive/`  
 
 
 **3. Explore the archive**
@@ -41,7 +41,7 @@ Navigate to `/archive/` and download the PDF:
 
 `WarevilleGazetteAnnualReport2025.pdf`
 
-The file is stored in the Downloads folder.
+The file is stored in the Downloads folder.  
 
 
 **4. Extract PDF metadata**
@@ -54,7 +54,7 @@ exiftool Downloads/WarevilleGazetteAnnualReport2025.pdf
 
 Found username:
 
-`jfrostwood`
+`jfrostwood`  
 
 
 **5. Identify the person**
@@ -68,14 +68,12 @@ Found the staff member:
 
 ## Answers :-
 
-Q.1] What is the name of the file that tells search engines which pages to skip?
---> `robots.txt`
-Q.2] Which username is stored in the report's metadata?
---> `jfrostwood`
-Q.3] Which member of Gazette staff does that username belong to?
---> `Jamie Frostwood`
-
---- 
+Q.1] What is the name of the file that tells search engines which pages to skip?  
+--> `robots.txt`  
+Q.2] Which username is stored in the report's metadata?  
+--> `jfrostwood`  
+Q.3] Which member of Gazette staff does that username belong to?  
+--> `Jamie Frostwood`  
 
 ## Notes :-
 
@@ -92,6 +90,7 @@ Use :
 ```bash
 exiftool '<filename>'
 ```
+
 
 Hardly anyone invents a fresh username for every website they join. People pick a handle they like and reuse it for years, across social media, forums, gaming accounts, and work systems. So one username found in one place becomes a thread you can pull. Search for it everywhere and you start collecting the same person's accounts, one after another. There are tools that automate this, such as **Sherlock** and **WhatsMyName**, which check a single name against hundreds of sites at once.
 
