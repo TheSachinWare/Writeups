@@ -122,7 +122,8 @@ STEP 3: Set these values:
 
 STEP 4: Set the secure password by typing "passwd enable"
 
-Once you complete these steps, your lighthouse sensor will be secured with authentication required and alarms triggered if anyone tries to change the configuration!
+Once you complete these steps,
+your lighthouse sensor will be secured with authentication required and alarms triggered if anyone tries to change the configuration!
 ```
 
 &nbsp;
@@ -149,9 +150,8 @@ Q.5] The AIDE confirmed the sender email is suspicious. What attack has been use
 --> Typosquatting.  
 
 Q.6] Follow the steps in the LLM for Security Research section and dig deeper. What flag did you get after learning how to secure the lighthouse sensor?  
-Answer Format: THM{___________________}
---> THM{lighthouse_secured!}.  
-
+Answer Format: THM{___________________}  
+--> `THM{lighthouse_secured!}`.  
 
 &nbsp;
 
@@ -164,13 +164,15 @@ Answer Format: THM{___________________}
 &nbsp;
 
 **LLM(Large Language Model)** :  A type of AI model trained on vast amounts of text data that generates human-like responses by predicting the most likely next token in a sequence.  
+
 &nbsp;
 
 **Next-token Prediction** :  
 The mechanism by which a large language model generates text. The model reads all preceding tokens, selects the single most probable next token, and repeats the process until the output is complete.  
 
 The technical term for this is next-token prediction. A token is roughly one word, though short common words sometimes share a token and longer words may split into two or three.
-The model reads everything in the message so far, then picks the single most probable next token. It adds that token to the message, reads everything again, and picks the next one. It repeats this process until the email is complete.
+The model reads everything in the message so far, then picks the single most probable next token. It adds that token to the message, reads everything again, and picks the next one. 
+It repeats this process until the email is complete.
 One step at a time. Over and over. That is the whole mechanism.
 
 &nbsp;
