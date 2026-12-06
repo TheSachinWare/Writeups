@@ -2,7 +2,7 @@
 
 Every personalised phishing email starts with information somebody left out in the open. Learn to find it the way an attacker would.
 
-## Steps
+## Solution
 
 **1. Check ExifTool**
 
