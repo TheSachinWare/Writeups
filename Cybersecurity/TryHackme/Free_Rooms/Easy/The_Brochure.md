@@ -15,12 +15,12 @@ The brochure's hero photo has an AI fingerprint. Follow the account that posted 
 4. Found the following hash in the posts of that account :
 
 ```text
-VEhNe1YzckBzX2FDQzB1bnRfaDRzX2lzM25fZjB1bmQhfQ==
+VEhNe1YzckBzX2FDQzB1bnRfaDRzX2IzM25fZjB1bmQhfQ==
 ```
 
 5. The hash was **Base64-encoded**. Decoded it using [CyberChef](https://gchq.github.io/CyberChef/) and retrieved the flag.
 ```text
-THM{V3r@s_aCC0unt_h4s_is3n_f0und!}
+THM{V3r@s_aCC0unt_h4s_b33n_f0und!}
 ```
 
 &nbsp;
