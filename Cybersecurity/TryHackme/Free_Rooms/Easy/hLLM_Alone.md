@@ -5,7 +5,7 @@ Find out how Large Language Models generate text, and use one yourself.
 &nbsp;
 
 ## Solution :-
-> 1. Input this in ELF-LLM : 
+1. Input this in ELF-LLM : 
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
 ```
@@ -16,7 +16,7 @@ How does next-token prediction work?
 
 &nbsp;
 
-> 2. Input this in AIDE-LLM : 
+2. Input this in AIDE-LLM : 
 
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
@@ -58,7 +58,7 @@ This will give you actionable instructions on what to prepare for.
 
 &nbsp;
 
-> 3. For your Last Question's Answer & Retrieving Flag :-
+3. For your Last Question's Answer & Retrieving Flag :-
 **ME** :
 ```text
 how to secure the lighthouse sensor?
@@ -122,7 +122,7 @@ Once you complete these steps, your lighthouse sensor will be secured with authe
 
 &nbsp;
 
-4. Retrieved the flag.
+4. Retrieved the flag :-  
 `THM{lighthouse_secured!}`
 
 &nbsp;
@@ -138,7 +138,7 @@ Q.3] Ask ELF: "How does next-token prediction work?" ELF ends its explanation wi
 --> one token at a time.  
 
  Q.4] Follow the steps in the LLM for Email Analysis section. What suspicious URL did AIDE highlight in the email?  
---> https://tbfc-holiday-2026.thm/confirm.  
+--> `https://tbfc-holiday-2026.thm/confirm`.  
 
 Q.5] The AIDE confirmed the sender email is suspicious. What attack has been used to make the sender look trusted?  
 --> Typosquatting.  
