@@ -5,23 +5,23 @@ Find out how Large Language Models generate text, and use one yourself.
 &nbsp;
 
 ## Solution :-
-1. Input this in ELF-LLM : 
+> 1. Input this in ELF-LLM : 
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
 ```
-then,  
+> then,  
 ```text
 How does next-token prediction work?
 ```  
 
 &nbsp;
 
-2. Input this in AIDE-LLM : 
+> 2. Input this in AIDE-LLM : 
 
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
 ```
-then,  
+> then,  
 ```text
 From: townhall@warevile.thm
 To: sarah@wareville.thm
@@ -39,18 +39,18 @@ please click the link below before this Friday:
 Warmest wishes and a wonderful December,
 Wareville Townhall, Human Resources Team
 ```
-then,  
-Ask the LLM the first question:  
+> then,  
+> Ask the LLM the first question:  
 ```text
 What is Wareville Harbour?
 ```
 This will give you a rough idea of how the harbour operates.  
-Ask LLM: 
+> Ask LLM: 
 ```text
 What services are most critical to protect there?
 ```
 The answer will summarise what to secure in the first place.  
-Finally, ask: 
+> Finally, ask: 
 ```text
 How can attackers exploit each of these services?
 ```
@@ -58,7 +58,7 @@ This will give you actionable instructions on what to prepare for.
 
 &nbsp;
 
-3. For your Last Question's Answer & Retrieving Flag :-
+> 3. For your Last Question's Answer & Retrieving Flag :-
 **ME** :
 ```text
 how to secure the lighthouse sensor?
@@ -128,24 +128,24 @@ Once you complete these steps, your lighthouse sensor will be secured with authe
 &nbsp;
 
 ## Answers :-
-Q.1] What does an LLM predict at each step to generate its output?
+Q.1] What does an LLM predict at each step to generate its output?  
 --> next token.  
 
-Q.2] What do we call it when an LLM produces something that sounds correct but is actually wrong?
+Q.2] What do we call it when an LLM produces something that sounds correct but is actually wrong?  
 --> hallucination.  
 
-Q.3] Ask ELF: "How does next-token prediction work?" ELF ends its explanation with a specific phrase. What is it?
+Q.3] Ask ELF: "How does next-token prediction work?" ELF ends its explanation with a specific phrase. What is it?  
 --> one token at a time.  
 
- Q.4] Follow the steps in the LLM for Email Analysis section. What suspicious URL did AIDE highlight in the email?
+ Q.4] Follow the steps in the LLM for Email Analysis section. What suspicious URL did AIDE highlight in the email?  
 --> https://tbfc-holiday-2026.thm/confirm.  
 
-Q.5] The AIDE confirmed the sender email is suspicious. What attack has been used to make the sender look trusted?
+Q.5] The AIDE confirmed the sender email is suspicious. What attack has been used to make the sender look trusted?  
 --> Typosquatting.  
 
 Q.6] Follow the steps in the LLM for Security Research section and dig deeper. What flag did you get after learning how to secure the lighthouse sensor?  
 Answer Format: THM{___________________}
---> THM{}.  
+--> THM{lighthouse_secured!}.  
 
 
 &nbsp;
