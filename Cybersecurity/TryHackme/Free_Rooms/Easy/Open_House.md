@@ -3,17 +3,16 @@
 Every personalised phishing email starts with information somebody left out in the open. Learn to find it the way an attacker would.  
 
 ## Solution :-
-
-
 **1. Check ExifTool**
 
-Open the terminal and type:
+> Open the terminal and type:
 
 ```bash
 exiftool
 ```
 
 Check whether ExifTool is installed.  
+
 
 
 **2. Open Firefox**
@@ -35,6 +34,7 @@ Found a directory:
 `/archive/`  
 
 
+
 **3. Explore the archive**
 
 Navigate to `/archive/` and download the PDF:
@@ -42,6 +42,7 @@ Navigate to `/archive/` and download the PDF:
 `WarevilleGazetteAnnualReport2025.pdf`
 
 The file is stored in the Downloads folder.  
+
 
 
 **4. Extract PDF metadata**
@@ -55,6 +56,7 @@ exiftool Downloads/WarevilleGazetteAnnualReport2025.pdf
 Found username:
 
 `jfrostwood`  
+
 
 
 **5. Identify the person**
