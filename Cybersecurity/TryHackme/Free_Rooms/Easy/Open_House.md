@@ -2,6 +2,8 @@
 
 Every personalised phishing email starts with information somebody left out in the open. Learn to find it the way an attacker would.  
 
+&nbsp;
+
 ## Solution :-
 **1. Check ExifTool**
 
@@ -59,6 +61,7 @@ Found username: `jfrostwood`
 
 Found the staff member: **Jamie Frostwood**
 
+&nbsp;
 
 ## Answers :-
 
@@ -70,6 +73,8 @@ Q.2] Which username is stored in the report's metadata?
 
 Q.3] Which member of Gazette staff does that username belong to?  
 --> `Jamie Frostwood`  
+
+&nbsp;
 
 ## Notes :-
 
@@ -99,6 +104,8 @@ exiftool '<filename>'
 Hardly anyone invents a fresh username for every website they join. People pick a handle they like and reuse it for years, across social media, forums, gaming accounts, and work systems. So one username found in one place becomes a thread you can pull. Search for it everywhere and you start collecting the same person's accounts, one after another. There are tools that automate this, such as **Sherlock** and **WhatsMyName**, which check a single name against hundreds of sites at once.
 
 ---
+
+&nbsp;
 
 - This Room :- [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy)
 - Similar Rooms :- [OhSINT](https://tryhackme.com/room/ohsint)
