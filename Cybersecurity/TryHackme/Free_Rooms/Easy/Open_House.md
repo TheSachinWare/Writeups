@@ -17,19 +17,19 @@ Check whether ExifTool is installed.
 
 **2. Open Firefox**
 
-Visit:
+> Visit:
 
 ```text
 http://MACHINE_IP
 ```
 
-Then check:
+> Then check:
 
 ```text
 http://MACHINE_IP/robots.txt
 ```
 
-Found a directory:
+> Found a directory:
 
 `/archive/`  
 
@@ -37,7 +37,7 @@ Found a directory:
 
 **3. Explore the archive**
 
-Navigate to `/archive/` and download the PDF:
+> Navigate to `/archive/` and download the PDF:
 
 `WarevilleGazetteAnnualReport2025.pdf`
 
@@ -47,33 +47,31 @@ The file is stored in the Downloads folder.
 
 **4. Extract PDF metadata**
 
-Open the terminal:
+> Open the terminal:
 
 ```bash
 exiftool Downloads/WarevilleGazetteAnnualReport2025.pdf
 ```
 
-Found username:
-
-`jfrostwood`  
+Found username: `jfrostwood`  
 
 
 
 **5. Identify the person**
 
-Checked the username in the `/archive/` directory.
+> Checked the username in the `/archive/` directory.
 
-Found the staff member:
-
-**Jamie Frostwood**
+Found the staff member: **Jamie Frostwood**
 
 
 ## Answers :-
 
 Q.1] What is the name of the file that tells search engines which pages to skip?  
 --> `robots.txt`  
+
 Q.2] Which username is stored in the report's metadata?  
 --> `jfrostwood`  
+
 Q.3] Which member of Gazette staff does that username belong to?  
 --> `Jamie Frostwood`  
 
