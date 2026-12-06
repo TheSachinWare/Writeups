@@ -2,7 +2,8 @@
 
 Every personalised phishing email starts with information somebody left out in the open. Learn to find it the way an attacker would.
 
-## Solution
+## Solution :-
+
 
 **1. Check ExifTool**
 
@@ -13,6 +14,7 @@ exiftool
 ```
 
 Check whether ExifTool is installed.
+
 
 **2. Open Firefox**
 
@@ -30,9 +32,8 @@ http://MACHINE_IP/robots.txt
 
 Found a directory:
 
-```text
-/archive/
-```
+`/archive/`
+
 
 **3. Explore the archive**
 
@@ -41,6 +42,7 @@ Navigate to `/archive/` and download the PDF:
 `WarevilleGazetteAnnualReport2025.pdf`
 
 The file is stored in the Downloads folder.
+
 
 **4. Extract PDF metadata**
 
@@ -52,9 +54,8 @@ exiftool Downloads/WarevilleGazetteAnnualReport2025.pdf
 
 Found username:
 
-```text
-jfrostwood
-```
+`jfrostwood`
+
 
 **5. Identify the person**
 
@@ -64,56 +65,37 @@ Found the staff member:
 
 **Jamie Frostwood**
 
-## Answers
 
-1. File that tells search engines which pages to skip: `robots.txt`
-2. Username stored in metadata: `jfrostwood`
-3. Gazette staff member: `Jamie Frostwood`
+## Answers :-
 
-## Important Notes
+Q.1] What is the name of the file that tells search engines which pages to skip?
+--> `robots.txt`
+Q.2] Which username is stored in the report's metadata?
+--> `jfrostwood`
+Q.3] Which member of Gazette staff does that username belong to?
+--> `Jamie Frostwood`
 
-**OSINT (Open Source Intelligence)**
+--- 
 
-OSINT means collecting information that is publicly available. It does not necessarily involve hacking or accessing restricted systems.
+## Notes :-
 
-**SOC (Security Operations Center)**
+**OSINT** stands for Open Source Intelligence. "Open source" here has nothing to do with software; it just means the information is out in the open and free for anyone to access. Reading someone's public profile is OSINT. Looking up a company's staff page is OSINT. No hacking, no passwords, no laws broken. That is exactly what makes it so useful to attackers, and so hard to spot: the target never even knows you were looking.
 
-A team of security professionals responsible for monitoring, detecting, investigating and responding to security threats.
+**Security Operations Center (SOC)** is a team of IT security professionals tasked with monitoring, preventing , detecting , investigating, and responding to threats within a company’s network and systems.
 
-**robots.txt**
+Most websites have a file called `robots.txt` sitting at the root of the site. It is a polite note to search engines like Google, listing the pages the site owner would rather not have appear in search results. Two things to know about it. First, it is public, and you can read it just by visiting it. Second, "please don't index this" is not the same as "you can't go here". It is a note asking search engines to look away, and nothing more.
 
-- Located in the website's root directory.
-- Tells search engines which pages or directories not to index.
-- Publicly accessible.
-- Does not prevent anyone from accessing those directories.
+Every file quietly records information about itself, called **metadata**. A photo remembers the camera that took it, the date, and sometimes the exact GPS location. A document remembers the program that made it and, very often, the account name of the person who wrote it. None of this shows on screen when you open the file. It is written automatically, and almost nobody publishing a file knows it is in there.
 
-**Metadata**
-
-Information stored inside files, such as author name, creation date, software used and sometimes GPS location.
-
-**ExifTool**
-
-Used to extract metadata from files.
-
-Syntax:
-
+**ExifTool** is a free, open-source command-line tool and Perl library by Phil Harvey for reading, writing, and editing metadata across images, videos, audio files, PDFs, and documents.
+Use :
 ```bash
-exiftool filename
+exiftool '<filename>'
 ```
 
-**Username Enumeration**
+Hardly anyone invents a fresh username for every website they join. People pick a handle they like and reuse it for years, across social media, forums, gaming accounts, and work systems. So one username found in one place becomes a thread you can pull. Search for it everywhere and you start collecting the same person's accounts, one after another. There are tools that automate this, such as **Sherlock** and **WhatsMyName**, which check a single name against hundreds of sites at once.
 
-People often reuse usernames across multiple platforms. Finding one username can help discover other accounts belonging to the same person.
+---
 
-Useful tools:
-- [Sherlock](https://github.com/sherlock-project/sherlock)
-- [WhatsMyName](https://github.com/WebBreacher/WhatsMyName)
-
-## Room Links
-
-- [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy)
-- [Similar Room: OhSINT](https://tryhackme.com/room/ohsint)
-
-**Key takeaway:**
-
-"None of it was hidden. Not one piece of it."
+- This Room :- [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy)
+- Similar Rooms :- [OhSINT](https://tryhackme.com/room/ohsint)
