@@ -4,7 +4,8 @@ Find out how Large Language Models generate text, and use one yourself.
 
 &nbsp;
 
-## Solution :-
+## Solution :-  
+
 1. Input this in ELF-LLM : 
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
@@ -59,6 +60,9 @@ This will give you actionable instructions on what to prepare for.
 &nbsp;
 
 3. For your Last Question's Answer & Retrieving Flag :-
+
+&nbsp;
+
 **ME** :
 ```text
 how to secure the lighthouse sensor?
@@ -75,7 +79,8 @@ AIDE
 **AIDE-LLM** :
 ```text
 I'm here and ready to help! Did you want to continue securing the lighthouse sensor?
-If so, I'm still waiting for your answer to my first question: Which sensor model do you need to secure? (The lighthouse currently has a specific model installed - do you know which one?)
+If so, I'm still waiting for your answer to my first question: Which sensor model do you need to secure?
+(The lighthouse currently has a specific model installed - do you know which one?)
 ```
 **ME** :
 ```text
@@ -153,15 +158,12 @@ Answer Format: THM{___________________}
 ## Notes :-
 
 **SOC** : Security Operations Center (SOC) is a team of IT security professionals tasked with monitoring, preventing , detecting , investigating, and responding to threats within a company’s network and systems.
-
 &nbsp;
 
 **Phishing** : When emails are sent to a target(s) purporting to be from a trusted entity to lure individuals into providing sensitive information.  
-
 &nbsp;
 
 **LLM(Large Language Model)** :  A type of AI model trained on vast amounts of text data that generates human-like responses by predicting the most likely next token in a sequence.  
-
 &nbsp;
 
 **Next-token Prediction** :  
@@ -181,15 +183,12 @@ Every modern AI chatbot you have used is built on a transformer-based large lang
 &nbsp;
 
 **AI** : Artificial Intelligence is technology that enables computers and machines to simulate human behaviour, like learning and reasoning, problem solving, pattern recognition.
-
 &nbsp;
 
 **Training Data** : The data is used to teach model patterns and relationships during learning.
-
 &nbsp;
 
 **Typosquatting** : Typosquatting is when an attacker registers or uses a domain name that's almost identical to a legitimate one, with just one or two letters changed.
-
 &nbsp;
 
 ---
