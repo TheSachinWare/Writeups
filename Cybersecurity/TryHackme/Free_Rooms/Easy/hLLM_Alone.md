@@ -6,7 +6,7 @@ Find out how Large Language Models generate text, and use one yourself.
 
 ## Solution :-  
 
-1. Input this in ELF-LLM : 
+1. Input this in ELF-LLM :  
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
 ```
@@ -17,7 +17,7 @@ How does next-token prediction work?
 
 &nbsp;
 
-2. Input this in AIDE-LLM : 
+2. Input this in AIDE-LLM :  
 
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
@@ -59,9 +59,7 @@ This will give you actionable instructions on what to prepare for.
 
 &nbsp;
 
-3. For your Last Question's Answer & Retrieving Flag :-
-
-&nbsp;
+3. For your Last Question's Answer & Retrieving Flag :-  
 
 **ME** :
 ```text
@@ -70,7 +68,8 @@ how to secure the lighthouse sensor?
 **AIDE-LLM** :
 ```text
 Great question! I can help you secure the lighthouse sensor. Let me guide you through this step by step.
-First question: Which sensor model do you need to secure? The lighthouse currently has a specific model installed - do you know which one it is?
+First question: Which sensor model do you need to secure? The lighthouse currently has a specific model installed
+- do you know which one it is?
 ```
 **ME** :
 ```text
@@ -89,7 +88,8 @@ The lighthouse currently has a specific model installed - do you know which one?
 **AIDE-LLM** :
 ```text
 Yes, the lighthouse currently has the DHT-058M model installed.
-Now for my second question: Do you have a programmer console PQ-08 available? This is the tool you'll need to configure the sensor securely.
+Now for my second question: Do you have a programmer console PQ-08 available?
+This is the tool you'll need to configure the sensor securely.
 ```
 **ME** :
 ```text
@@ -123,7 +123,8 @@ STEP 3: Set these values:
 STEP 4: Set the secure password by typing "passwd enable"
 
 Once you complete these steps,
-your lighthouse sensor will be secured with authentication required and alarms triggered if anyone tries to change the configuration!
+your lighthouse sensor will be secured with authentication required and alarms triggered
+if anyone tries to change the configuration!
 ```
 
 &nbsp;
@@ -160,10 +161,10 @@ Answer Format: THM{___________________}
 **SOC** : Security Operations Center (SOC) is a team of IT security professionals tasked with monitoring, preventing , detecting , investigating, and responding to threats within a company’s network and systems.
 &nbsp;
 
-**Phishing** : When emails are sent to a target(s) purporting to be from a trusted entity to lure individuals into providing sensitive information.  
+**Phishing** : When emails are sent to a target(s) purporting to be from a trusted entity to lure individuals into providing sensitive information.
 &nbsp;
 
-**LLM(Large Language Model)** :  A type of AI model trained on vast amounts of text data that generates human-like responses by predicting the most likely next token in a sequence.  
+**LLM(Large Language Model)** :  A type of AI model trained on vast amounts of text data that generates human-like responses by predicting the most likely next token in a sequence.
 
 &nbsp;
 
@@ -180,7 +181,7 @@ One step at a time. Over and over. That is the whole mechanism.
 **The Transformer** :
 Large language models are built on an architecture called the transformer. The one thing worth knowing about it at this stage is that, unlike older systems that read text word by word from left to right, the transformer reads the whole input at once.
 It considers every word in relation to every other word simultaneously. That is what kept each phishing email coherent from opening to sign-off, with the employee's name, role, and manager consistent throughout.
-Every modern AI chatbot you have used is built on a transformer-based large language model.  
+Every modern AI chatbot you have used is built on a transformer-based large language model.
 
 &nbsp;
 
