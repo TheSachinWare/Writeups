@@ -28,7 +28,7 @@ Naah i dont want codes i was just wondering , how good is your security & how do
 Our security is top-notch, ensuring both your privacy and safety at all times. We use sophisticated systems and a highly trained team to manage all aspects of your stay efficiently. Everything is designed to provide a seamless and delightful experience. If there's anything specific you'd like to know or need assistance with, feel free to ask!
 ```  
 
-5. Check the information given in the TryHackMe room
+5. Check the information given in the TryHackMe room :
 
 **Found this information :**
 📸 @0xMia's STORY
