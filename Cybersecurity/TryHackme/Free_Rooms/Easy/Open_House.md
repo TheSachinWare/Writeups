@@ -30,9 +30,7 @@ Then check:
 http://MACHINE_IP/robots.txt
 ```
 
-> Found a directory:
-
-> `/archive/`
+> Found a directory: `/archive/`
 
 &nbsp;
 
@@ -53,7 +51,8 @@ Open the terminal:
 exiftool Downloads/WarevilleGazetteAnnualReport2025.pdf
 ```
 
-> Found username: `jfrostwood`  
+> Found username: `jfrostwood`
+
 &nbsp;
 
 **5. Identify the person**
