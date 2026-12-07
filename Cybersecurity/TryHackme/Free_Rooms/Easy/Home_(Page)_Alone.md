@@ -10,7 +10,7 @@ Every personalised phishing email starts with information somebody left out in t
 
 ## Answers :-
 
-Q.1] What language defines the structure of web pages and uses tags like <p>?  
+Q.1] What language defines the structure of web pages and uses tags like `<p>`?  
 --> `HTML`.  
 
 Q.2] In the demo site (View Site → The Code — What the developer sees), what is the hex value of the page’s background (e.g., #AB2CD5)?  
@@ -35,7 +35,7 @@ Q.6] And what status code did the web server return?
 
 **HTML** :  
 HTML (HyperText Markup Language) defines the structure of web pages: text blocks, buttons, images, and more. 
-It does this by wrapping content in tags like <h1>, <p>, and <img> that label each piece of content and tell the browser what it is and how the tags work together.  
+It does this by wrapping content in tags like `<h1>`, `<p>`, and `<img>` that label each piece of content and tell the browser what it is and how the tags work together.  
 Note that the whole HTML page should be wrapped in the <html> tag, which contains two more tags: <head> for styles and JavaScript, 
 and <body> for what you actually see on the page. If you want to add a paragraph, add it inside the body.  
 &nbsp;
