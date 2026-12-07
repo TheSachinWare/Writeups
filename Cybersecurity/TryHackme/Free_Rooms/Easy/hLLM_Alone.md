@@ -10,7 +10,7 @@ Find out how Large Language Models generate text, and use one yourself.
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
 ```
-> then,  
+then,  
 ```text
 How does next-token prediction work?
 ```  
@@ -22,7 +22,7 @@ How does next-token prediction work?
 ```text
 I will send you an email. Analyse whether it is phishing and explain why.
 ```
-> then,  
+then,  
 ```text
 From: townhall@warevile.thm
 To: sarah@wareville.thm
@@ -40,18 +40,18 @@ please click the link below before this Friday:
 Warmest wishes and a wonderful December,
 Wareville Townhall, Human Resources Team
 ```
-> then,  
-> Ask the LLM the first question:  
+then,  
+Ask the LLM the first question:  
 ```text
 What is Wareville Harbour?
 ```
 This will give you a rough idea of how the harbour operates.  
-> Ask LLM: 
+Ask LLM: 
 ```text
 What services are most critical to protect there?
 ```
 The answer will summarise what to secure in the first place.  
-> Finally, ask: 
+Finally, ask: 
 ```text
 How can attackers exploit each of these services?
 ```
@@ -129,8 +129,7 @@ if anyone tries to change the configuration!
 
 &nbsp;
 
-4. Retrieved the flag :-  
-`THM{lighthouse_secured!}`
+4. Retrieved the flag :-  `THM{lighthouse_secured!}`
 
 &nbsp;
 
