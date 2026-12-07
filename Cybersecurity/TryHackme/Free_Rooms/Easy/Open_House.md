@@ -7,7 +7,7 @@ Every personalised phishing email starts with information somebody left out in t
 ## Solution :-
 **1. Check ExifTool**
 
-> Open the terminal and type:
+Open the terminal and type:
 
 ```bash
 exiftool
@@ -18,7 +18,7 @@ Check whether ExifTool is installed.
 
 **2. Open Firefox**
 
-> Visit:
+Visit:
 
 ```text
 http://MACHINE_IP
@@ -32,34 +32,34 @@ http://MACHINE_IP/robots.txt
 
 > Found a directory:
 
-`/archive/`  
+> `/archive/`  
 &nbsp;
 
 **3. Explore the archive**
 
-> Navigate to `/archive/` and download the PDF:
+Navigate to `/archive/` and download the PDF:
 
-`WarevilleGazetteAnnualReport2025.pdf`
+> `WarevilleGazetteAnnualReport2025.pdf`
 
 The file is stored in the Downloads folder.  
 &nbsp;
 
 **4. Extract PDF metadata**
 
-> Open the terminal:
+Open the terminal:
 
 ```bash
 exiftool Downloads/WarevilleGazetteAnnualReport2025.pdf
 ```
 
-Found username: `jfrostwood`  
+> Found username: `jfrostwood`  
 &nbsp;
 
 **5. Identify the person**
 
-> Checked the username in the `/archive/` directory.
+Checked the username in the `/archive/` directory.
 
-Found the staff member: **Jamie Frostwood**
+> Found the staff member: **Jamie Frostwood**
 
 &nbsp;
 
