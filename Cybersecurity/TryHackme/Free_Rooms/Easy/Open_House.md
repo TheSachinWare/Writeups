@@ -24,7 +24,7 @@ Visit:
 http://MACHINE_IP
 ```
 
-> Then check:
+Then check:
 
 ```text
 http://MACHINE_IP/robots.txt
@@ -32,7 +32,8 @@ http://MACHINE_IP/robots.txt
 
 > Found a directory:
 
-> `/archive/`  
+> `/archive/`
+
 &nbsp;
 
 **3. Explore the archive**
