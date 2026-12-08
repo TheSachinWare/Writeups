@@ -24,7 +24,8 @@ Files like this are small settings files that many websites use behind the scene
 so the website's own code can read them automatically. They're never meant to be opened by a visitor's browser, but if one is sitting in a public folder, 
 nothing stops it from being opened like any other file.  
 
-> That new `config.env` line only shows up now, with the -x env flag turned on, it's a file, not a folder, so the first scan could never have found it.  
+> That new `config.env` line only shows up now, with the -x env flag turned on, it's a file, not a folder, so the first scan could never have found it.
+
 &nbsp;
 
 Visit the `config.env` file's address directly in your browser by entering the URL `http://<TARGET_IP>/config.env`. 
@@ -32,7 +33,6 @@ You'll see its raw contents in plain text, no login required. Credentials for lo
 &nbsp;
 
 > Somewhere in that file are lines that look like CMS_USERNAME=`admin` and CMS_PASSWORD=`Gazette2026!`, each followed by a value.  
-&nbsp;
 
 Go back to the admin panel you found earlier. Log in using the username admin and the password you just found in the config.env file.
 
