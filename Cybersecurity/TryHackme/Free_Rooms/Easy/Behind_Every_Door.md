@@ -33,7 +33,6 @@ You'll see its raw contents in plain text, no login required. Credentials for lo
 &nbsp;
 
 > Somewhere in that file are lines that look like CMS_USERNAME=`admin` and CMS_PASSWORD=`Gazette2026!`, each followed by a value.  
-
 Go back to the admin panel you found earlier. Log in using the username admin and the password you just found in the config.env file.
 
 &nbsp;
