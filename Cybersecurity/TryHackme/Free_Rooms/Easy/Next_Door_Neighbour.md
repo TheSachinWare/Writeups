@@ -62,7 +62,7 @@ The number is sitting in the address bar, and you are allowed to type anything y
 
 **Enumeration** :  
 - **Normally**, The act of naming or listing things one after another, or a list made that way.  
-- **In cybersecurity**, actively probing a system, network, or application to pull out detailed information like valid usernames, open ports, running services, shared folders, and hostnames.
+- **In cybersecurity**, actively probing a system, network, or application to pull out detailed information like valid usernames, open ports, running services, shared folders, and hostnames.  
 &nbsp;
 
 The only thing that actually closes an IDOR is the site checking, every single time, that the account you are asking for is yours before it sends anything back. 
@@ -70,7 +70,5 @@ The check has to happen on the server, where you cannot touch it, because anythi
 
 
 ---
-
-&nbsp;
 
 - This Room :- [Next Door Neighbour](https://tryhackme.com/room/idor-aoc2026-n8fbmwsa5v)
