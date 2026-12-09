@@ -58,6 +58,7 @@ IDOR stands for Insecure Direct Object Reference, which is a mouthful for a very
 and they often put that number straight into the web address so the site knows which one to fetch.
 It becomes an IDOR when the site fetches whatever number you ask for without ever checking whether it is yours. 
 The number is sitting in the address bar, and you are allowed to type anything you like in there.  
+&nbsp;
 
 **Enumeration** :  
 - **Normally**, The act of naming or listing things one after another, or a list made that way.  
