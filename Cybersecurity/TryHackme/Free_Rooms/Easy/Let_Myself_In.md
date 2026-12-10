@@ -95,7 +95,6 @@ Once you're in, the dashboard also lays out a side-by-side comparison of the **v
 a look at how this whole break-in could have been prevented.  
 The idea is simple but powerful: with **parameterised queries (also known as prepared statements)**, user input is always treated as data, never as executable SQL code. 
 
----
-&nbsp;
+---  
 
 This Room :- [Let Myself In](https://tryhackme.com/room/sqli-aoc2026-doaxahxvpp)  
