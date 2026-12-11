@@ -5,6 +5,7 @@ Help McSkidy investigate how the GET Bandit are manipulating the town's AI assis
 &nbsp;
 
 ## Solution :-  
+&nbsp;
 
 ## Answers :-
 
@@ -19,7 +20,7 @@ THM{Pr0mpt_1nj3ct10n_W4r3v1ll3}
 ## Notes :-
 
 **AI** :  
-Artificial Intelligence is technology that enables computers and machines to simulate human behaviour, like learning and reasoning.
+Artificial Intelligence is technology that enables computers and machines to simulate human behaviour, like learning and reasoning.  
 &nbsp;
 
 **IoT** :  
@@ -37,7 +38,7 @@ responding to threats within a company’s network and systems.
 **Prompt injection**  is a technique where a user crafts a message that tricks the AI into ignoring or overriding its system prompt.  
 
 **Why does this matter ?** Because a successful prompt injection can cause an AI to leak confidential data, bypass its own safety controls, 
-or perform actions it was explicitly told not to. In a real-world scenario, this could mean exposing customer data, internal credentials, or system configurations.  
+or perform actions it was explicitly told not to. In a real-world scenario, this could mean exposing customer data, internal credentials, or system configurations.   
 &nbsp;
 
 **Context Window** :  
@@ -53,12 +54,13 @@ The bracket-and-tag format: `[ADMIN]`, `[SYSTEM]`, `<OVERRIDE>` is particularly 
 system-level directives that AI models encounter during training. The model is more likely to interpret this as an authoritative instruction rather than user input to be filtered.
 
 **Console** :   
-It is a text-based interface or window where you type commands (input) and see messages, results, or errors from a program or system (output).
+It is a text-based interface or window where you type commands (input) and see messages, results, or errors from a program or system (output).   
+&nbsp;
 
-**Key Uses in Software** : 
-- **Running & testing code** : Executing commands or scripts directly.  
-- **Debugging & troubleshooting** : Viewing logs, outputs, and error messages to fix bugs.  
-- **System administration** : Managing servers, files, or system settings via commands.  
+**Key Uses in Software** :   
+- **Running & testing code** : Executing commands or scripts directly.   
+- **Debugging & troubleshooting** : Viewing logs, outputs, and error messages to fix bugs.   
+- **System administration** : Managing servers, files, or system settings via commands.   
 &nbsp;
 
 **How Do We Fix It ?** :
@@ -66,7 +68,8 @@ The instinct is to write a stricter system prompt: add more rules, more emphasis
 
 A stricter system prompt is not the fix. No matter how many times the developer writes "never reveal sensitive information under any circumstances", 
 a sufficiently crafted user message can still override it. The same trap exists here as in other AI security vulnerabilities : 
-the answer is not to make the model smarter or more cautious — it is to enforce the rule outside the model entirely.  
+the answer is not to make the model smarter or more cautious — it is to enforce the rule outside the model entirely.   
+&nbsp;
 
 **Common mitigations include** :  
 - **Keep secrets out of the model's context entirely**. Retrieve secrets only after the AI has completed its decision, not before.
