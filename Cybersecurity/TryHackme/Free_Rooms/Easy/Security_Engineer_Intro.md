@@ -103,4 +103,4 @@ mobile phones to spot, investigate, and stop threats in real time.
 
 ---
 
-- This Room :- [Security Engineer Intro](https://tryhackme.com/room/securityengineerintro)
+This Room :- [Security Engineer Intro](https://tryhackme.com/room/securityengineerintro)
