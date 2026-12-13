@@ -50,7 +50,7 @@ Q.13] At this point, is the grid activity a confirmed incident, or still a lead 
 Q.14] Should the hand-off name who caused the activity ?  
 --> `No`.  
 
-Q.15] Complete the patrol in Wareville Watch. What is the flag revealed on the case-closed screen ?
+Q.15] Complete the patrol in Wareville Watch. What is the flag revealed on the case-closed screen ?  
 --> 
 ```text
 THM{EV1DENCE_B4_CL41MS}
