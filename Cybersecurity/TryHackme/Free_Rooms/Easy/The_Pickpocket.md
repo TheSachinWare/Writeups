@@ -64,7 +64,7 @@ accounts are valuable and often less protected.
 | Trojan | Pretends to be something safe so you'll open it |  
 | Ransomware | Locks your files and demands payment to unlock them |   
 | Spyware / info stealer	| Quietly watches and steals your data |   
-| Adware	| Buries you in ads and tracks what you do |  
+| Adware	| Buries you in ads and tracks what you do |    
 &nbsp;
 
 **REST** :  
