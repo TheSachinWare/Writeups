@@ -66,6 +66,7 @@ accounts are valuable and often less protected.
 | Spyware / info stealer	| Quietly watches and steals your data |   
 | Adware	| Buries you in ads and tracks what you do |
 
+&nbsp;
 **REST** :  
 REST (representational state transfer) is a software architectural style that was created to guide the design and development of the architecture for the World Wide Web. 
 REST defines a set of constraints for how the architecture of a distributed, Internet-scale hypermedia system, such as the Web, should behave. 
