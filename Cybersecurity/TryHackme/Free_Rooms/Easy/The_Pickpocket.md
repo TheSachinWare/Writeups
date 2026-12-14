@@ -65,7 +65,6 @@ accounts are valuable and often less protected.
 | Ransomware | Locks your files and demands payment to unlock them |   
 | Spyware / info stealer	| Quietly watches and steals your data |   
 | Adware	| Buries you in ads and tracks what you do |
-&nbsp;
 
 **REST** :  
 REST (representational state transfer) is a software architectural style that was created to guide the design and development of the architecture for the World Wide Web. 
