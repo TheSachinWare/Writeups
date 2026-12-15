@@ -45,9 +45,9 @@ would need direct control over the CPU, memory, files, devices, and security. Th
 **CPU** :  
 A central processing unit (CPU)—also called a central processor or main processor—is the most important processor in a given computer. 
 Its electronic circuitry executes instructions of a computer program, such as arithmetic, logic, controlling, and input/output (I/O) operations. 
-This role contrasts with that of external components, such as main memory and I/O circuitry,[1] and specialized coprocessors such as graphics processing units (GPUs).
+This role contrasts with that of external components, such as main memory and I/O circuitry,[1] and specialized coprocessors such as graphics processing units (GPUs).  
 **RAM** :   
-Random-access memory (RAM; /ræm/) is a form of electronic computer memory that can be read and changed in any order, typically used to store working data and machine code.
+Random-access memory (RAM; /ræm/) is a form of electronic computer memory that can be read and changed in any order, typically used to store working data and machine code.  
 **Linux** :   
 Linux is a command line operating system based on unix. There are multiple operating systems that are based on Linux.   
 &nbsp;
@@ -55,7 +55,7 @@ Linux is a command line operating system based on unix. There are multiple opera
 **System Privilege Layers** :  
 Inside a modern computer, different parts of the system operate at various permission levels. Some components can communicate directly with the hardware, while regular applications run in a safer, restricted environment. This separation is intentional and helps prevent conflicts and security issues.  
 - **Kernel space** : The privileged, locked-down core of the OS. This is where the kernel, the part of the operating system that directly manages hardware and system resources, runs. It has unrestricted access to the CPU, memory, storage, and all hardware components.
-- **User space** : Where all standard applications run. Applications in the user space are deliberately prevented from accessing hardware directly. Whenever they need to open or save a file, play a sound, or connect to Wi-Fi, they must make a system call and request that the kernel act on their behalf.
+- **User space** : Where all standard applications run. Applications in the user space are deliberately prevented from accessing hardware directly. Whenever they need to open or save a file, play a sound, or connect to Wi-Fi, they must make a system call and request that the kernel act on their behalf.    
 &nbsp;
 
 | OS Responsibility	| What the OS Does | Example |
@@ -67,6 +67,7 @@ Inside a modern computer, different parts of the system operate at various permi
 | Device Management	| Loads drivers and provides a universal interface (hardware abstraction layer), so apps can say “print this” or “play this sound” | Plugging in a new mouse, printer, or external hard drive and having it work immediately |     
 
 &nbsp;
+
 **Firewall** :  
 A security tool, hardware or software that is used to filter network traffic by stopping unauthorized incoming and outgoing traffic.  
 
