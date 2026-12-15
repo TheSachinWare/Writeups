@@ -143,7 +143,7 @@ Alpine Linux, Bottlerocket AWS, Flatcar Linux.
 &nbsp;
 
 
-**Why So Many Operating Systems ?** 
+**Why So Many Operating Systems ?**   
 Different devices and environments require different capabilities from an OS. A laptop must be user-friendly and support multitasking. Servers require stability, security, and must be able to run continuously without interruption. Mobile devices need power efficiency and hardware integration to extend battery life. Embedded systems use lightweight operating systems designed for a specialized purpose.  
 The companies and communities that develop these operating systems also have their own goals. Some focus on ease of use, performance, security, openness, or customization. Because each environment values different capabilities, no single OS is the perfect fit for every situation. Instead, an ecosystem of operating systems has evolved.  
 
