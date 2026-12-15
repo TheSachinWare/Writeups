@@ -22,7 +22,21 @@ What version of Ubuntu Mate is your computer running ?
 
 Q.4] Check out the Hardware section of the System tab.  
 How much memory is allocated to your machine ?   
---> `1.9 GiB`.  
+--> `1.9 GiB`.   
+
+Q.5] Open the File Systems tab in System Monitor.  
+What Type is listed for the /dev/root device ?  
+--> `ext4`.  
+
+Q.6] After opening the Home directory on the Desktop, how many user directories exist ?  
+--> `3`.  
+
+Q.7] Navigate to Alex's home directory and explore the Documents folder.  
+What is the flag value contained in note.txt ?  
+--> 
+```text
+THM{new_pc_for_free!}
+```  
 
 &nbsp;
 
@@ -87,7 +101,7 @@ At a basic level, your operating system handles :
 Interaction with the OS can be divided into two main parts: the graphical user interface (GUI) and the command-line interface (CLI).  
 **GUI** :   
 It provides a graphical representation of all the information you want to access on your computer.   
-The graphical user interface, or GUI, is a form of user interface that allows users to interact with electronic devices through graphical icons and audio indicators such as primary notation, instead of text-based UIs, typed command labels or text navigation. GUIs were introduced in reaction to the perceived steep learning curve of command-line interfaces (CLIs),which require commands to be typed on a computer keyboard.   
+The graphical user interface, or GUI, is a form of user interface that allows users to interact with electronic devices through graphical icons and audio indicators such as primary notation, instead of text-based UIs, typed command labels or text navigation. GUIs were introduced in reaction to the perceived steep learning curve of command-line interfaces (CLIs), which require commands to be typed on a computer keyboard.   
 **CLI** :   
 The command-line interface, or CLI, allows users to interact with a computer by typing text-based commands. Rather than clicking icons or menus, users enter commands using a keyboard to perform tasks. CLIs are commonly used for their speed, flexibility, and control.   
 The CLI is where you enter specific text-based commands to retrieve or manipulate information. Instead of clicking on icons, you tell the computer exactly what you want using words and syntax that the system understands. This gives you far more precision, control, and speed, especially for advanced tasks, but it requires familiarity with the commands. Back to the maps analogy. Using the CLI is like entering the exact GPS coordinates of your destination. It’s direct and extremely accurate, but only if you know the correct information to type.  
