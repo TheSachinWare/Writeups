@@ -41,6 +41,7 @@ including HTTP and TCP, which we will encounter directly in this room :
 | HTTP | Loading web pages and talking to web-based control panels |
 | DNS | Turning a name like vaulthaxors.thm into an IP address, the network's phone book |
 | TCP | The underlying connection that carries HTTP (and much else) reliably from one end to the other |   
+
 Every packet in a capture is tagged with the protocol it is using, and Wireshark shows us that tag directly. Once we know a packet is HTTP, 
 we know it is almost certainly a web request or a web response.    
 &nbsp;
