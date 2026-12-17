@@ -26,10 +26,25 @@ Q.5] In the packet list, which column tells us which computer a packet was sent 
 --> `Destination`.  
 
 Q.6] Using Follow HTTP Stream on the training file, what single word appears in the page title ?  
---> ``.  
+--> `welcome`.   
 
-Q.7] 
+Q.7] The staff login page rejects one request and accepts the next. What credentials does the accepted request use to log in ?  
+--> `townhall:gingerbread`.   
 
+Q.8] What User-Agent is the attacker using on their requests ?  
+--> `GET-Bandits/1.0`.  
+
+Q.9] What page did the attacker request to cut the power ?  
+--> `/admin/blackout`.  
+
+Q.10] What credentials did the attacker use to log into the Wareville Power Grid admin page ?  
+--> `gridops:black0ut`.  
+
+Q.11] Following the streams, what flag did you find ?  
+--> 
+```text
+THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}
+```
 &nbsp;
 
 ## Notes :-
@@ -87,7 +102,8 @@ Wireshark opens and immediately shows us a busy-looking screen split into three 
 | Source | The IP address that sent the packet |
 | Destination | The IP address the packet was sent to |
 | Protocol | What language the packet is speaking, for example HTTP or DNS |
-| Info | A short, human-readable summary of what the packet is doing |  
+| Info | A short, human-readable summary of what the packet is doing |   
+
 &nbsp;
 
 **Filtering Out the Noise** :   
