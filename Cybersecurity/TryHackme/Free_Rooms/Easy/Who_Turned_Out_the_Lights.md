@@ -19,7 +19,16 @@ Q.2] What piece of information acts like the "from" and "to" address on that env
 Q.3] What is the name for a saved recording of network traffic ? (Four-letter term)     
 --> `pcap`.    
 
-Q.4]
+Q.4] Which display filter shows only web (website) traffic ?  
+--> `http`.  
+
+Q.5] In the packet list, which column tells us which computer a packet was sent to ?  
+--> `Destination`.  
+
+Q.6] Using Follow HTTP Stream on the training file, what single word appears in the page title ?  
+--> ``.  
+
+Q.7] 
 
 &nbsp;
 
@@ -60,6 +69,40 @@ It is the closest thing a defender has to CCTV footage for a network. Nothing is
 Packet capture (PCAP) is a networking practice involving the interception of data packets travelling over a network. Once the packets are captured, 
 they can be stored by IT teams for further analysis. The inspection of these packets allows IT teams to identify issues and solve network problems affecting daily operations.  
 &nbsp;
+
+**Wireshark** :  
+Wireshark is a free tool that opens a packet capture and lays out every single packet in a list we can actually read.  
+Wireshark opens and immediately shows us a busy-looking screen split into three sections.  
+
+- **The packet list (top)**, one row per packet. This is where we will spend almost all of our time
+- **The packet details (bottom-left)**, everything Wireshark knows about whichever packet we have selected above
+- **The packet bytes (bottom-right)**, the raw data behind that packet, which we can safely ignore for this room
+&nbsp;
+
+**Reading the Packet List** :  
+| Column | What it tells us |
+| --- | --- |
+| No. | The packet's position in the capture |
+| Time | When it was captured, relative to the start |
+| Source | The IP address that sent the packet |
+| Destination | The IP address the packet was sent to |
+| Protocol | What language the packet is speaking, for example HTTP or DNS |
+| Info | A short, human-readable summary of what the packet is doing |  
+&nbsp;
+
+**Filtering Out the Noise** :   
+A real capture can contain thousands of packets, almost all of it irrelevant to whatever we are investigating. Scrolling through all of them by hand would take forever, and most of what we would see has nothing to do with our case. This is where the display filter bar comes in, the text box sitting just above the packet list.   
+**Reading a Full Conversation** :  
+A single packet only shows us a fragment of a conversation, since a request and its reply usually arrive as separate packets, sometimes several of them each. To read the whole exchange, request and response together, as readable text, we use Follow Stream.   
+**A Header Worth Knowing** :   
+Every request carries more than just an address to go to. It also carries a short line called the User-Agent, which identifies what program sent it.  
+Attackers do not always bother imitating a real browser, and sometimes they leave a distinctive one behind without meaning to. It is worth glancing at this header on any request that looks out of place, since it can be the easiest way to tell one visitor's traffic apart from everyone else's.   
+**Reading Login Details in the Packet Details Pane** :  
+Not every login sends its password as a plain form. Some send it inside a request header called Authorization.   
+&nbsp;
+
+**Base64** :   
+An encoding scheme that represents binary data as ASCII text using a 64-character alphabet (A-Z, a-z, 0-9, +, /). Base64 is not encryption; it is just a different way of writing text so it can travel safely inside things like web headers. 
 
 ---
 
